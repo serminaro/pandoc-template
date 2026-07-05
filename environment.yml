@@ -1,0 +1,11 @@
+name: pandoc-win
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandoc
+  - pandas
+  - numpy
+  - matplotlib
+  - jupyter
+  - ipykernel
