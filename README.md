@@ -152,3 +152,10 @@ O padrão do exemplo (`figuras.ipynb` → PNG em `figuras/` → referência em
 | Instalação da ferramenta principal | tarball em `~/opt` (sem apt) | `conda install -c conda-forge pandoc` |
 | PDF | LuaLaTeX do sistema (`texlive-full`) | TinyTeX (sem admin, `%APPDATA%`) |
 | Ambiente Python compartilhado | conda `quarto-debian` | conda `pandoc-win` |
+
+## Licença
+
+Distribuído sob a **GNU General Public License v3.0** (GPLv3) — veja
+[`LICENSE`](LICENSE). Você pode usar, modificar e redistribuir livremente,
+inclusive para fins comerciais, desde que qualquer versão modificada que você
+distribua permaneça sob a mesma licença, com o código-fonte disponível.
